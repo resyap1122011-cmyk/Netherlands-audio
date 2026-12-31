@@ -1,4 +1,26 @@
 [
-  { "name": "Buka Sitik Joss", "file": "basuri/1.buka sitik joss.mp3" },
-  { "name": "Baik Baik Sayang", "file": "basuri/baik baik sayang.mp3" },
+  {
+    "name": "Buka Sitik Joss",
+    "file": "basuri/1.buka sitik joss.mp3"
+  },
+  {
+    "name": "Jaangan Tungu Lama Lama",
+    "file": "basuri/10.jaangan tungu lama lama.mp3"
+  },
+  {
+    "name": "Lelaki Cadangan MJBB",
+    "file": "basuri/11.lelaki cadangan mjbb.mp3"
+  },
+  {
+    "name": "Kicau Kicau Mania MJB",
+    "file": "basuri/12.kicau kicau mania mjb.mp3"
+  },
+  {
+    "name": "Alan Walker 42Not",
+    "file": "basuri/13.alan walker 42Not.mp3"
+  },
+  {
+    "name": "Kopi Dangdut 48Not",
+    "file": "basuri/14.kopi dangdut 48not.mp3"
+  }
 ]
